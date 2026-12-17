@@ -1,7 +1,7 @@
 from pathlib import Path
 
 import pandas as pd
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from tqdm import tqdm
 
 
